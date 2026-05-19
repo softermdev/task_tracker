@@ -76,3 +76,5 @@ gem "paranoia"
 gem "paper_trail"
 
 gem "tailwindcss-rails"
+
+gem "rspec-rails"
