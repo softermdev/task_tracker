@@ -15,7 +15,7 @@ class Project < ApplicationRecord
 
   # Scopes
   scope :active, -> { where(deleted_at: nil) }
-  scope :archived, -> { where.not(deleted_at: nil) }
+  scope :archived, -> { only_deleted }
 
   # Methods
   def add_member(user, role: 'member')

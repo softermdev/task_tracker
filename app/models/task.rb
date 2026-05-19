@@ -18,14 +18,14 @@ class Task < ApplicationRecord
   validates :creator, presence: true
 
   # Callbacks
-  after_save :add_assignee_to_project_members, if: :assignee_id_changed?
+  after_save :add_assignee_to_project_members, if: :saved_change_to_assignee_id?
   
   # Turbo Streams Broadcasts
   broadcasts_to ->(task) { [task.project, "tasks"] }, inserts_by: :prepend, target: "tasks_list"
 
   # Scopes
   scope :active, -> { where(deleted_at: nil) }
-  scope :archived, -> { where.not(deleted_at: nil) }
+  scope :archived, -> { only_deleted }
   scope :by_status, ->(status) { where(status: status) }
   scope :by_priority, ->(priority) { where(priority: priority) }
   scope :assigned_to, ->(user) { where(assignee: user) }
