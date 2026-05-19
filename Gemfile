@@ -78,3 +78,7 @@ gem "paper_trail"
 gem "tailwindcss-rails"
 
 gem "rspec-rails"
+
+gem "factory_bot_rails"
+
+gem "simplecov"
