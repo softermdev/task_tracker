@@ -188,13 +188,6 @@ bin/rails test
 bin/rails test:system
 ```
 
-## 🔒 Security Features
-
-- **Soft Deletes** - Data is never permanently deleted
-- **Version History** - Track all changes with Paper Trail
-- **CSRF Protection** - Built-in Rails security
-- **XSS Protection** - Automatic output escaping
-- **SQL Injection Prevention** - Parameterized queries
 
 ## 📁 Project Structure
 
@@ -218,26 +211,6 @@ task_tracker/
 └── public/
 ```
 
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- [Ruby on Rails](https://rubyonrails.org/) - The web framework
-- [Tailwind CSS](https://tailwindcss.com/) - For the beautiful UI
-- [Hotwire](https://hotwired.dev/) - For real-time features
-- [SortableJS](https://sortablejs.github.io/Sortable/) - For drag-and-drop functionality
 
 ---
 
